@@ -1,0 +1,12 @@
+{
+  "appId": "com.shadowrealm.game",
+  "appName": "Shadow Realm",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
